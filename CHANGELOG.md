@@ -1,0 +1,98 @@
+# Deedforged — Development changelog
+**Kurt Palmer | December 29, 2026 | History through the v0.4.13 working revision**
+
+This is a chronological record of design decisions and documented packages, not a claim that every feature was shipped to GitHub or tested in a live Foundry world. Early milestones are grouped by development phase because exact release numbers are not established by the surviving notes. Later entries are based on the release notes in the system package. Superseded mechanics are included for historical context, not as current rules.
+
+## Changelog maintenance policy
+- Update this file for every change or correction, whether rules, Foundry code, art, books, data migration, or documentation.
+- Record the version/date, changed behavior, affected books or system files, compatibility and migration notes, and verification status.
+- Distinguish draft decisions, tests, and actual releases; retain superseded entries as history.
+- Maintain matching copies in the system and PDF repositories.
+
+## Before numbered release records
+### 1. Original universal RPG design
+- Classless characters grow through relevant use of stats, skills and powers. The original rank-zero result of 1 was named Beginner's Luck; subsequent stages were d4, d6, d8 and d10.
+- Five uses were originally planned for skills and powers, 25 for attributes. Power growth could buy die size, extra dice or distance. Players could make separate copies of a power and advance each differently.
+- Three actions per turn; extra actions bought boosts. Physical and Mental Health were separate, with injury penalties. Attacks and powers shared the same resolution system.
+- The first rulebooks introduced fantasy rules, a generic bestiary and the teaching adventure The Lantern at Reedwater.
+
+### 2. Rules and playtest foundations
+- Opposed attacks, round defense, temporary reaction rolls, flat armor, mental versus physical damage, typed resistance and weakness, minimum damaging Harm, and flat Harm progression gradually replaced early models.
+- Movement began at 10 ft., growing in 5-ft steps on its own paced progression. Special movements, ranged attacks and range costs were added.
+- Skills were consolidated into base skills, specializations and mastery. Gear stopped gaining ranks. Weapon traits, mundane gear and special magic/technology items were added.
+- Starter packages, use trackers, health growth, companions, familiar bonds, crafting, sci-fi/horror settings, and more books were designed.
+- The Foundry system grew from basic actor/item sheets into automated roll dialogs, attacks and defenses, advancement, damage, condition effects, action counters, maps, portraits and compendiums.
+
+### 3. Early playtest and collaboration
+- First playtest showed that heroes did not rank up during a session. Starter training, optional one-shot bonus Marks, and longer-term growth were revised; duplicate/overlapping skills reduced.
+- Defense became a single round score, with six basic defenses and optional Shield Block; reaction can reinforce one hit or change type.
+- Native Foundry compendiums, game-content imports, GM-confirmed learning and clean UI became priorities. Programmer branch work takes priority over conflicting revisions.
+- ORC open rules notice adopted; Deedforged name, art and original story material reserved. Official license PDF bundled separately.
+
+## Documented version history
+### 0.3.0 — Playtest baseline
+- Recorded playtest-era rules and starter content; later releases superseded parts of this baseline.
+### 0.3.3 — Private native catalog and communication tools
+- 577 canonical stock entries (182 skills/specializations, 169 powers, 226 equipment/projects/modes); safe catalog migration preview; 24 transparent tokens.
+- Native image hover, image chat sharing, private messaging/language features and dice tray introduced; encounter PH and MH care tracked separately.
+### 0.3.4 — Compendium-only data
+- Native packs become the source of truth rather than runtime catalog.json. Retains stock identities and migration safety checks.
+### 0.3.5 — Expanded starter adventures
+- Silent Signal and Museum After Midnight each expanded to 36 pages, with four tactical maps, six pregens, creature records and color-coded journals.
+### 0.3.6 — Adventure storytelling
+- Both new starters grew to 39 pages, with GM backstories, secret/clue guidance, read-aloud opening and four keyed rooms.
+### 0.3.7 — Foundry v14 identity and map tools
+- Controlled-token chat speaker and native portrait work; ancestry/background and origin traits, Common + ancestry language; 60 transparent player tokens.
+- Labeled map counters; then-current defense minimum d4. Books separated into Deedforge-PDF-s.
+### 0.3.8 — Compendium browser and scaling adventures
+- Programmer's native compendium browser integrated, preserving 577 stock entries. Circular draggable watches, map +/- and hide/show; player zoom fallback.
+- 100 additional tokens (160 total); five scaling adventures, 55 actors, 20 scenes and 10 journals.
+### 0.3.9 — Private crafting and visual effects
+- Defense matchup penalties standardized to attacker −1/+1. Tiered crafting and supporting knowledge requirements. Optional Sequencer visuals and campaign memory preview.
+- Historical maximum-face critical still used in this release.
+### 0.4.0 — Criticals, points and boss roles
+- Introduced trained matching-dice criticals (then roll boosts), shared themed player/GM pools, Mob/Encounter/Solo roles, telegraphed boss effects and visual dependencies.
+- Full campaign path concept expanded across genres.
+### 0.4.1 — Point ledger and acquisition approval
+- Carry points across sessions; reset at adventure/volume or distinct downtime. Helping Hand removed. GM approval requests and actor-specific acquisition locking.
+- Theme names expanded, spend limits and reward history clarified.
+### 0.4.2 — Dice interface redesign
+- Compact original dice controls and calculator; roll modes, modifiers and native roll handling.
+### 0.4.3 — Foundry 14 chat integration
+- Revised dice tray for the new rich-text composer; further sidebar diagnostics.
+### 0.4.4 — Sidebar isolation
+- Standalone detached dice controls; diagnostic work on sidebar tab failure. A fresh Deedforged world worked in the reported playtest; old world remained affected.
+### 0.4.5 — Chat portrait and messenger
+- GM recipient option, configurable chat portraits and controlled-token speaker. Retains current-user exclusion and native command handling.
+### 0.4.6 — Resource counters and simulations
+- Critical feedback on normal skill checks; color-coded actions, reactions, PH/MH heal slots and movement. Manual resource adjustment. Reproducible combat simulator.
+### 0.4.7 — Balance revision
+- RP changed to d4−1 for all checks. Novice PH/MH reduced to 7 each; one trained attribute, five trained skills, three trained powers. Health and creature profiles rebalanced.
+- Higher starting tiers and Mob/no-reaction rules retained. 110 automated tests reported, not live client tests.
+### 0.4.8 — Encounter builder
+- Mathematical encounter estimate with risk categories and reproducible party/enemy simulations; expanded GM tools.
+### 0.4.9 — Boss creator, defeat and books
+- Editable Solo boss presets, counterplay guidance, forgiving defeat: zero health incapacitates without automatic death. Additional reference books, worlds and travel content.
+### 0.4.10 — Public package and documentation maintenance
+- Separate Foundry and book repositories maintained; duplicate Discord PDFs and standalone defeat/recovery volume removed from revised distribution; recovery guidance moved into themed rules.
+### 0.4.11 — Clarity and rules revision
+- Matching trained dice grant one bonus success per extra matching die, even if below CR; no extra face boost. Flexible initiative, minimum Harm, mental armor, language learning (10 Marks), chosen injury dice.
+- One successful PH and one successful MH heal per target per encounter; failed attempts no longer capped. Potions heal 1 plus successes, subject to dose cap. Companion command and vehicle skill checks. Core reference tables and layout repairs.
+### 0.4.12 — Current working revision (approved design)
+- Round movement to nearest 5 ft. using cumulative measured distance; exact diagonal distances before rounding.
+- Shield Block adds an additional Melee Combat die instead of fixed equipment d4.
+- Perfect Defense: trained matching defense dice grant one optional damage-negation charge per round. Other effects still apply.
+- Area attack uses one shared roll against each affected target independently; each gets full legal Harm bonus, once per attacker/target/round. Each area boost adds 5 ft. radius.
+- Recovery V maximum 2 for base, 3 for relevant specialty, 4 for mastery. Potion dose caps unchanged. Remove separate Stabilize action.
+- Fortune Points is the universal party pool; setting-specific names remain. Range and point-earning tables revised.
+- System-agnostic adventure editions requested as separate distribution (not a mechanics replacement).
+- Publication/completion status: see accompanying implementation report and tests; this entry records approved design, not proof of release.
+
+## Historical sources
+Conversation design and playtest decisions; PLAYTEST_v0.3.0.md; RELEASE_0.3.3_PRIVATE.md through RELEASE_0.4.11.md; current approved v0.4.12 decisions. Historical versions are not installation recommendations. 
+
+## v0.4.13 — condition reference and IP risk reduction
+- Added native token conditions, top-left status panel, optional animations, and alphabetical trait/condition reference.
+- Renamed flagged titles, setting names, powers and creature labels; safe GM stock migration preserves progress.
+- Replaced risky art, added neutral ORC notices, and retained native compendiums.
+- Passed 136 automated tests; all 49 updated PDFs opened. Private build verified before publication; v0.4.13 is the version selected for GitHub publication.
