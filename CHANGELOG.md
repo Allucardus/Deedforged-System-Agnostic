@@ -7,7 +7,7 @@ This is a chronological record of design decisions and documented packages, not 
 - Update this file for every change or correction, whether rules, Foundry code, art, books, data migration, or documentation.
 - Record the version/date, changed behavior, affected books or system files, compatibility and migration notes, and verification status.
 - Distinguish draft decisions, tests, and actual releases; retain superseded entries as history.
-- Maintain matching copies in the system and PDF repositories.
+- Maintain matching copies in all three GitHub repositories: the Foundry system, Deedforged PDF library, and system-agnostic adventure library. Update and publish the changelog with every change or correction.
 
 ## Before numbered release records
 ### 1. Original universal RPG design
@@ -96,3 +96,4 @@ Conversation design and playtest decisions; PLAYTEST_v0.3.0.md; RELEASE_0.3.3_PR
 - Renamed flagged titles, setting names, powers and creature labels; safe GM stock migration preserves progress.
 - Replaced risky art, added neutral ORC notices, and retained native compendiums.
 - Passed 136 automated tests; all 49 updated PDFs opened. Private build verified before publication; v0.4.13 is the version selected for GitHub publication.
+- Publication recorded: all three GitHub main branches now contain v0.4.13 — system d64b44e, PDF library 1251430, and system-agnostic library 6254f5e. The 13 system-neutral adventures, original ORC document, notices, README and release notes were published separately; all 18 file paths were verified by Git blob hash. Programmer branches were not modified.
