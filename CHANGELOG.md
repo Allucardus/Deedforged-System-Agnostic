@@ -1,5 +1,5 @@
 # Deedforged — Development changelog
-**Kurt Palmer | December 29, 2026 | History through the v0.4.13 working revision**
+**Kurt Palmer | December 29, 2026 | History through the v0.4.14 working revision**
 
 This is a chronological record of design decisions and documented packages, not a claim that every feature was shipped to GitHub or tested in a live Foundry world. Early milestones are grouped by development phase because exact release numbers are not established by the surviving notes. Later entries are based on the release notes in the system package. Superseded mechanics are included for historical context, not as current rules.
 
@@ -97,3 +97,12 @@ Conversation design and playtest decisions; PLAYTEST_v0.3.0.md; RELEASE_0.3.3_PR
 - Replaced risky art, added neutral ORC notices, and retained native compendiums.
 - Passed 136 automated tests; all 49 updated PDFs opened. Private build verified before publication; v0.4.13 is the version selected for GitHub publication.
 - Publication recorded: all three GitHub main branches now contain v0.4.13 — system d64b44e, PDF library 1251430, and system-agnostic library 6254f5e. The 13 system-neutral adventures, original ORC document, notices, README and release notes were published separately; all 18 file paths were verified by Git blob hash. Programmer branches were not modified.
+
+
+## v0.4.14 — Character creation and customizable campaign calendar
+- Integrated gryvon's seven character-creation commits through b498766, preserving the native compendium browser, existing starting rules, and history. Added the nine-step wizard and native ancestry (17), background (16), and origin trait (11) reference packs. No existing PC items or Marks are rewritten automatically.
+- Improved visible world Item and custom compendium origin discovery, linked origin validation for same-name reference copies, origin images and localized type labels. Existing origin traits remain access keys, not bonus powers. The GM approves origin choices at the table; equipment remains a wishlist rather than an automatic budget.
+- Added a shared, persistent, system-native campaign calendar accessible from token controls, Settings, and GM desk. Customize calendar/era names, 1–14 weekdays, 1–24 months (1–120 days each), year/date, epoch weekday, and optional repeating leap years. Browse months without moving time; GM can advance/reverse days or weeks and add/edit/remove public dated events.
+- Calendar changes do not alter combat, health, Fortune Points, or crafting/downtime mechanics. All clients can view the date; only GMs can change the date, calendar structure or events. No external calendar module is needed.
+- Verified 137 automated tests on the programmer branch, then 143 on the combined build (including permission, calendar rollover, custom origin references, and native pack regression checks). Foundry VTT v14.371 remains the compatibility target; live Foundry UI testing is still needed.
+- Foundry-only feature update. The tabletop rules, adventure PDFs, ORC license, and art are unchanged. Changelog copies are maintained in the three repositories.
