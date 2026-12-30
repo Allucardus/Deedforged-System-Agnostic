@@ -1,5 +1,5 @@
 # Deedforged — Development changelog
-**Kurt Palmer | December 29, 2026 | History through the v0.4.16 working revision**
+**Kurt Palmer | December 29, 2026 | History through the v0.4.17 working revision**
 
 This is a chronological record of design decisions and documented packages, not a claim that every feature was shipped to GitHub or tested in a live Foundry world. Early milestones are grouped by development phase because exact release numbers are not established by the surviving notes. Later entries are based on the release notes in the system package. Superseded mechanics are included for historical context, not as current rules.
 
@@ -120,3 +120,10 @@ Conversation design and playtest decisions; PLAYTEST_v0.3.0.md; RELEASE_0.3.3_PR
 - Personal story goal control now supports persistent milestone notes, even before an adventure begins. Existing GM-confirmed +1 shared point per hero per adventure remains; selecting a goal or logging a note never grants a point. Adventure-specific goals are milestone options.
 - Corrected old two-trait wording and adventure reward terminology in 34 PDFs; 15 include the current five-page Character Goals & Traits reference, which is also available separately. Other historic running headers remain historical; appendix governs this revision.
 - Validation: 150 automated Node tests passed (including native pack integrity, goal persistence, source eligibility, all stock goal/universal-trait unlocks, mastery gating, and the programmer's checkout regressions). PDF page edits rendered and inspected. Live Foundry v14.371 wizard, character-sheet rendering and multiplayer rewards still require a world smoke test. No changes to the programmer's branch.
+
+## v0.4.17 — Focused play usability (December 29, 2026)
+- Clarified Mental Armor Reduction and colored PH reduction red / MH reduction teal. Removed redundant visible numbers from action, reaction and PH/MH healing circles; retained manual correction and accessible counts.
+- Replaced dense point spending form with an affordable-effect picker, short costs, selection-specific description and contextual controls. Named pending actions can supply an exchange reference; existing GM approval, shared pool ledger, consent and no-repeat checks retained.
+- Simplified boss builder with automatic tier/mechanic presets and expandable customization. Added 12 optional rollable special powers and eight GM-run mechanics with warnings, costs and counterplay. Encounter builder defaults to current scene/player-owned party or sample, offers a refresh button, collapses advanced assumptions and detailed statistics, and defaults estimates to 500 trials.
+- Map counters default to roughly one grid square; GM can adjust each counter's size and visibility (everyone, GM only, selected players). Each user can independently resize their own display. Legacy counter drawings are normalized on opening the GM manager, retaining center, values and previous audience. This is presentation visibility, not confidential storage.
+- Foundry-only update targeting v14.371; no changes to PDFs, compendium content or prior programmer wizard/checkout work. All 154 automated tests passed, including focused counter, boss-power, point-picker and sheet regressions. Modified templates compiled and both builder forms rendered for inspection. Live multiplayer/UI testing remains necessary.
