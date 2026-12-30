@@ -1,5 +1,5 @@
 # Deedforged — Development changelog
-**Kurt Palmer | December 29, 2026 | History through the v0.4.14 working revision**
+**Kurt Palmer | December 29, 2026 | History through the v0.4.15 working revision**
 
 This is a chronological record of design decisions and documented packages, not a claim that every feature was shipped to GitHub or tested in a live Foundry world. Early milestones are grouped by development phase because exact release numbers are not established by the surviving notes. Later entries are based on the release notes in the system package. Superseded mechanics are included for historical context, not as current rules.
 
@@ -106,3 +106,9 @@ Conversation design and playtest decisions; PLAYTEST_v0.3.0.md; RELEASE_0.3.3_PR
 - Calendar changes do not alter combat, health, Fortune Points, or crafting/downtime mechanics. All clients can view the date; only GMs can change the date, calendar structure or events. No external calendar module is needed.
 - Verified 137 automated tests on the programmer branch, then 143 on the combined build (including permission, calendar rollover, custom origin references, and native pack regression checks). Foundry VTT v14.371 remains the compatibility target; live Foundry UI testing is still needed.
 - Foundry-only feature update. The tabletop rules, adventure PDFs, ORC license, and art are unchanged. Changelog copies are maintained in the three repositories.
+
+## v0.4.15 — Campaign-themed calendar and dedicated toolbar
+- Moved the native campaign calendar to its own top-level left scene-toolbar control for players and GMs, retaining Settings and GM Desk launchers.
+- Added six visual presets, automatic campaign-genre matching/manual override, and a GM-only Custom appearance editor with live preview, colors, type, textures, border radius, logo and background. Appearance uses a distinct synchronized world setting.
+- Added configurable month/season artwork, optional cosmetic lunar cycles and categorized public events (existing events remain General); share theme and calendar structure JSON independently without transferring dates/events. No combat or tabletop rules changed.
+- All 147 Node contract/regression tests passed. Six rendered Handlebars theme and player views checked; live Foundry v14.371 scene-toolbar and multiplayer verification still pending. Existing character creation, native compendiums and other programmer branches preserved.
